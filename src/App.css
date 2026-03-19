@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #cc4ffe, #00f2fe);
+  color: rgb(0, 0, 255);
+}
+
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.card {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 26px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+h1 {
+  font-size: 3.5rem;
+}
+
+h2 {
+  margin: 10px 0;
+}
+
+.forecast {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.forecast-item {
+  background: rgba(255,255,255,0.7);
+  padding: 10px;
+  border-radius: 10px;
+  margin: 5px;
+  flex: 1 1 100px;
+  transition: transform 0.2s;
+}
+
+.forecast-item:hover {
+  transform: scale(1.05);
+}
+
+.chart-container {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 15px;
+  border-radius: 15px;
+}
